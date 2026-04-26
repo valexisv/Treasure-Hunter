@@ -11,6 +11,13 @@ If the function tries one path where it picks up some treasure, but ultimately r
 The final path trace would look different, because you are trying different directions in a different order. So originally it was up, down, left, right, so you would go from (0,0), (1,0),(2,0) the up path would fail first every time because it is a boundary, and its been visited and then it would be down. Then depending on the rest of the maze it would change. If the order changed to, up, down, left, right, then it would be (0,0) (0,1)(0,2). It moves right to (0,1) because its not a bound, unless there is a spot that is blocked, it would be true. Already the output would be different because of the directions order. 
 
 
+Picture of the file being read:
+
+<img width="64" height="67" alt="Screenshot 2026-04-26 at 3 42 50 PM" src="https://github.com/user-attachments/assets/1afe7510-16d6-4728-bfa5-04e797224f05" />
+
+Picture of the output
+
+<img width="329" height="320" alt="Screenshot 2026-04-26 at 3 42 42 PM" src="https://github.com/user-attachments/assets/4ba259a2-a2bf-4d1f-97d1-ee5b61161e1c" />
 
 
 
